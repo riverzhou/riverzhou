@@ -5,7 +5,7 @@
 :point_right: `Windows` `Linux` `MacOS` `Android`   
 :point_right: `ARP` `IP` `TCP` `UDP` `HTTP`  
 :point_right: `libevent` `redis` `mysql`  
-:point_right: `PyTorch` `Scikit-Learn` `XgBoosts`
+:point_right: `PyTorch` `Scikit-Learn` `XGBoosts`  
 :point_right: `Matplotlib` `Numpy` `PySide6` `Autobahn`  
 :point_right: `Electron` `Tuari`
 :point_right: `VIM` `sed` `VSCode`
